@@ -1,0 +1,8 @@
+interface:
+  display_name: "Project Handoff Hygiene"
+  short_description: "Shared context and backup hygiene for large projects"
+  brand_color: "#2563EB"
+  default_prompt: "Use $project-handoff-hygiene to initialize lightweight shared context, handoff rules, and backup hygiene for this large project."
+
+policy:
+  allow_implicit_invocation: true
